@@ -1,0 +1,1 @@
+This repository contains functions for post-processing trace eyeblink conditioning (EBC) data and merging information into a master dataset. See the file EBC Task and Variables Description.txt for a complete breakdown of the variable names and how they were calculated.
